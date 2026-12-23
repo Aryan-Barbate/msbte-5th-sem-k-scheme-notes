@@ -1,0 +1,224 @@
+/* ==========================================================================
+   MSBTE 5th Sem (OSY, SET, ADMS) — Obsidian Mobile Learning Stylesheet
+   Optimized for Phone & Tablet Portrait Reading, Active Recall & Easy Study
+   ========================================================================== */
+
+/* 1. Mobile Viewport Padding & Typography Optimization */
+body.is-mobile .metadata-container,
+body.is-phone .metadata-container {
+  display: none !important;
+}
+
+body.is-mobile .markdown-preview-view,
+body.is-mobile .markdown-source-view.mod-cm6 .cm-scroller,
+body.is-phone .markdown-preview-view,
+body.is-phone .markdown-source-view.mod-cm6 .cm-scroller {
+  padding-left: 14px !important;
+  padding-right: 14px !important;
+  padding-bottom: 96px !important; /* Extra bottom space above mobile floating toolbar */
+  font-size: 15.5px !important;
+  line-height: 1.62 !important;
+}
+
+/* Comfortable heading scale on narrow phone screens */
+body.is-mobile .markdown-rendered h1,
+body.is-phone .markdown-rendered h1 {
+  font-size: 1.45em !important;
+  line-height: 1.28 !important;
+  margin-top: 0.6em !important;
+  margin-bottom: 0.5em !important;
+  letter-spacing: -0.01em;
+}
+
+body.is-mobile .markdown-rendered h2,
+body.is-phone .markdown-rendered h2 {
+  font-size: 1.24em !important;
+  line-height: 1.32 !important;
+  margin-top: 1.2em !important;
+  margin-bottom: 0.45em !important;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+body.is-mobile .markdown-rendered h3,
+body.is-phone .markdown-rendered h3 {
+  font-size: 1.1em !important;
+  line-height: 1.35 !important;
+  margin-top: 1em !important;
+  margin-bottom: 0.35em !important;
+}
+
+/* 1.5 Global Code Size Variable for Obsidian (Applied across core, plugins, and views) */
+:root,
+body {
+  --code-size: 0.94rem !important;
+}
+
+/* 2. Fenced Code Blocks (``` ```) & ASCII Diagrams — Reading View + Live Preview Editor */
+.markdown-rendered pre,
+.markdown-preview-view pre,
+.markdown-reading-view pre,
+body.is-mobile .markdown-rendered pre,
+body.is-phone .markdown-rendered pre,
+.cm-s-obsidian .HyperMD-codeblock,
+.cm-line.HyperMD-codeblock,
+body.is-mobile .cm-line.HyperMD-codeblock,
+body.is-phone .cm-line.HyperMD-codeblock {
+  font-size: 0.94rem !important; /* Clean, comfortably readable font size for fenced ``` blocks */
+  line-height: 1.5 !important;
+  font-family: var(--font-monospace) !important;
+}
+
+.markdown-rendered pre,
+.markdown-preview-view pre,
+body.is-mobile .markdown-rendered pre,
+body.is-phone .markdown-rendered pre {
+  white-space: pre !important;
+  word-wrap: normal !important;
+  overflow-wrap: normal !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  padding: 12px 14px !important;
+  border-radius: 8px !important;
+  max-width: 100% !important;
+}
+
+.markdown-rendered pre code,
+.markdown-preview-view pre code,
+body.is-mobile .markdown-rendered pre code,
+body.is-phone .markdown-rendered pre code {
+  white-space: pre !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  font-family: var(--font-monospace) !important;
+  font-size: 0.94rem !important;
+  display: inline-block;
+  min-width: 100%;
+}
+
+/* Ensure Live Preview fenced code block lines (``` ```) maintain font size & spacing */
+.cm-s-obsidian .HyperMD-codeblock,
+.cm-line.HyperMD-codeblock {
+  font-size: 0.94rem !important;
+  line-height: 1.5 !important;
+}
+
+/* Ensure inline code (`code`) in prose, tables, and Live Preview remains crisp & easily readable */
+.markdown-rendered :not(pre) > code,
+.markdown-preview-view :not(pre) > code,
+.cm-s-obsidian span.cm-inline-code {
+  font-size: 0.9em !important;
+  font-family: var(--font-monospace) !important;
+  padding: 2px 5px !important;
+}
+
+/* 3. Responsive Touch-Scrollable Tables on Mobile */
+.markdown-rendered table,
+body.is-mobile .markdown-rendered table,
+body.is-phone .markdown-rendered table {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  border-collapse: collapse !important;
+  font-size: 0.86rem !important;
+  line-height: 1.42 !important;
+  margin: 12px 0 !important;
+}
+
+body.is-mobile .markdown-rendered th,
+body.is-mobile .markdown-rendered td,
+body.is-phone .markdown-rendered th,
+body.is-phone .markdown-rendered td {
+  padding: 7px 10px !important;
+  min-width: 85px;
+  vertical-align: top !important;
+}
+
+body.is-mobile .markdown-rendered th:first-child,
+body.is-mobile .markdown-rendered td:first-child {
+  min-width: 95px;
+  font-weight: 600;
+}
+
+/* 4. Callouts & Active-Recall Flashcards (Tap-to-Reveal) */
+.markdown-rendered .callout {
+  border-radius: 10px !important;
+  margin: 10px 0 !important;
+  padding: 10px 12px !important;
+}
+
+.markdown-rendered .callout-title {
+  font-weight: 650 !important;
+  padding: 2px 0 !important;
+  align-items: center;
+}
+
+/* Make collapsible callout headers easy to tap with thumb on mobile */
+body.is-mobile .callout.is-collapsible .callout-title,
+body.is-phone .callout.is-collapsible .callout-title {
+  min-height: 36px;
+  cursor: pointer;
+}
+
+/* 5. Mobile Navigation Callout Links — Touch-Friendly Pill Buttons */
+.callout[data-callout="info"] .callout-content p a.internal-link {
+  display: inline-block;
+  padding: 3px 8px;
+  margin: 2px 2px;
+  border-radius: 6px;
+  background-color: var(--background-secondary-alt, rgba(128, 128, 128, 0.14));
+  text-decoration: none !important;
+  font-weight: 500;
+  font-size: 0.9em;
+}
+
+/* 6. Responsive Images & Diagrams */
+.markdown-rendered img,
+.markdown-preview-view img {
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 8px !important;
+  display: block;
+  margin: 10px auto !important;
+}
+
+/* 7. Mermaid Diagrams — Smooth Mobile Scaling & Touch Scroll */
+.markdown-rendered .mermaid {
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  max-width: 100% !important;
+  text-align: center;
+  padding: 6px 0;
+}
+
+.markdown-rendered .mermaid svg {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* 8. KaTeX / MathJax Formulas — Prevent Horizontal Cutoff on Mobile */
+.math-block,
+mjx-container[display="true"] {
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  -webkit-overflow-scrolling: touch !important;
+  max-width: 100% !important;
+  padding: 4px 2px !important;
+}
+
+/* 9. Compact Lists on Mobile to Maximize Vertical Content Density */
+body.is-mobile .markdown-rendered ul,
+body.is-mobile .markdown-rendered ol,
+body.is-phone .markdown-rendered ul,
+body.is-phone .markdown-rendered ol {
+  padding-inline-start: 1.35em !important;
+  margin-top: 0.35em !important;
+  margin-bottom: 0.5em !important;
+}
+
+body.is-mobile .markdown-rendered li,
+body.is-phone .markdown-rendered li {
+  margin-bottom: 0.25em !important;
+}

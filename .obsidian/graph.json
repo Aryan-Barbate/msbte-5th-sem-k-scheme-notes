@@ -1,0 +1,51 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": true,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Technologies/MongoDB\"",
+      "color": {
+        "a": 1,
+        "rgb": 3800852
+      }
+    },
+    {
+      "query": "path:\"Technologies/Express\"",
+      "color": {
+        "a": 1,
+        "rgb": 16722902
+      }
+    },
+    {
+      "query": "path:\"Technologies/NodeJS\"",
+      "color": {
+        "a": 1,
+        "rgb": 1503487
+      }
+    },
+    {
+      "query": "path:\"Technologies/React\"",
+      "color": {
+        "a": 1,
+        "rgb": 11032055
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -0.3,
+  "nodeSizeMultiplier": 2.03649953285581,
+  "lineSizeMultiplier": 0.718031765805045,
+  "collapse-forces": false,
+  "centerStrength": 0.499844285269386,
+  "repelStrength": 8.30270943631268,
+  "linkStrength": 0.524758642167549,
+  "linkDistance": 255,
+  "scale": 0.5359795996225915,
+  "close": true
+}

@@ -1,0 +1,19 @@
+{
+  "obsidian-prism-theme@@color-schemes-lt": "pt-color-scheme-swan-lt",
+  "obsidian-prism-theme@@color-schemes-dt": "pt-color-scheme-raven-dt",
+  "obsidian-prism-theme@@accent-style-dt": "pt-accent-style-borderandfilled-dt",
+  "obsidian-prism-theme@@dark-accent-color-preset": "pt-accent-color-purple-dt",
+  "obsidian-prism-theme@@highlight-text-accent-dt": "pt-highlight-text-accent-dt",
+  "obsidian-prism-theme@@file-line-width": 730,
+  "minimal-advanced@@hide-settings-desc": false,
+  "minimal-style@@callouts-style": "callouts-default",
+  "anuppuccin-theme-settings-extended@@catppuccin-theme-extended": "ctp-notion-light",
+  "anuppuccin-theme-settings-extended@@anp-theme-ext-light": true,
+  "anuppuccin-theme-settings-extended@@anp-theme-ext-dark": true,
+  "anuppuccin-theme-settings-extended@@catppuccin-theme-dark-extended": "ctp-royal-velvet",
+  "anuppuccin-theme-settings-extended@@anp-theme-ext-amoled": false,
+  "anp-custom-rainbow-colors@@rainbow-color-1-default": "rainbow-color-1-red",
+  "anp-custom-rainbow-colors@@rainbow-color-2-default": "rainbow-color-2-maroon",
+  "anp-custom-rainbow-colors@@rainbow-color-3-default": "rainbow-color-3-flamingo",
+  "anp-custom-rainbow-colors@@rainbow-color-4-default": "rainbow-color-4-yellow"
+}
